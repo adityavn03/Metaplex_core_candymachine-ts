@@ -1,0 +1,8 @@
+.env
+node_modules
+test-ledger
+core.so
+candy_guard.so
+candy_machine_core.so
+dist/
+target/
